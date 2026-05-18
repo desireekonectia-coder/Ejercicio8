@@ -9,28 +9,61 @@
 <body>
     <header>
         <nav>
-            <a href="" class="nav-link">enlace</a>
-            <a href="" class="nav-link">enlace</a>
-            <a href="" class="nav-link">enlace</a>
-            <a href="" class="nav-link">enlace</a>
+            <a href="" class="nav-link">enlace 1</a>
+            <a href="" class="nav-link">enlace 2</a>
+            <a href="" class="nav-link">enlace 3</a>
+            <a href="" class="nav-link">enlace 4</a>
         </nav>
     </header>
     <main>
         <section class="contenido">
             <h2 class="head-section">Seccion 1</h2>
+            <div class="padre">
+                <div class="hijo"></div>
+            </div>
         </section>
 
-         <section class="contenido">
+        <section class="contenido">
             <h2 class="head-section">Seccion 2</h2>
+            <div class="azul" style="position: relative; width: 600px; height: 400px; margin: 0 auto;">
+                <div class="blancos" style="position: absolute; top: 0; left: 0; width: 120px; height: 70px; display: flex; align-items: center; justify-content: center;">
+                    Izquierda-arriba
+                </div>
+                <div class="blancos" style="position: absolute; top: 0; right: 0; width: 120px; height: 70px; display: flex; align-items: center; justify-content: center;">
+                    Derecha-arriba
+                </div>
+                <div class="blancos" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 120px; height: 70px; display: flex; align-items: center; justify-content: center;">
+                    Centro
+                </div>
+                <div class="blancos" style="position: absolute; bottom: 0; left: 0; width: 120px; height: 70px; display: flex; align-items: center; justify-content: center;">
+                    Izquierda-abajo
+                </div>
+                <div class="blancos" style="position: absolute; bottom: 0; right: 0; width: 120px; height: 70px; display: flex; align-items: center; justify-content: center;">
+                    Derecha-abajo
+                </div>
+            </div>
         </section>
 
-         <section class="contenido">
+        <!-- Se eliminan los bloques azules duplicados -->
+        <section class="contenido">
             <h2 class="head-section">Seccion 3</h2>
+            <div class="contenedor-grid">
+                <div class="textos">
+                    <h3>Contenido</h3>
+                    <p>Borrachos faraón por abrir que mi, y los árboles el.Y con pasan viva sensitivo mi de las muerte, comida término las quemadas golondrina que los. Musgos árboles tierra bajo.</p>
+                    <a href="" class="boton textos">ENLACE</a>
+                </div>
+                <div class="imagen">
+                    <img src="descarga.jpg" alt="imagen de seccion 3" width="100px" height="100px">
+                
+                    <a href="" class="boton-textos">ENLACE</a>
+                </div>
+            </div>
         </section>
 
     </main>
     <footer>
-        
+
     </footer>
 </body>
 </html>
